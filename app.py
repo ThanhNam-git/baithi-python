@@ -5,7 +5,7 @@ from datetime import datetime
 from flask import Flask, jsonify
 
 app = Flask(__name__)
-VERSION = "v1.0"  # doi so nay roi push de kiem tra CI/CD
+VERSION = "v2.0"  # doi so nay roi push de kiem tra CI/CD
 
 
 @app.route("/")
